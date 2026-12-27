@@ -1,0 +1,4 @@
+101,The Hobbit,J.R.R. Tolkien,Fantasy,1,None,0-0-0
+102,C Programming Language,Kernighan and Ritchie,Programming,0,Hooman,2026-5-10
+103,1984,George Orwell,Fiction,1,None,0-0-0
+104,Data Structures in C,Mark Allen Weiss,Programming,1,None,0-0-0
